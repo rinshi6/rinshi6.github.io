@@ -1,89 +1,151 @@
 <!doctype html>
 <html lang="en">
-    <head>
+  <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Rinshi Kumari — Software Engineer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <title>Rinshi Kumari | Software Development Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <h1 class="logo" id="name">Rinshi Kumari</h1>
-        <nav class="nav">
+        <a class="logo" href="#top" id="name">Rinshi Kumari</a>
+        <nav class="nav" aria-label="Primary navigation">
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
-    <main>
+    <main id="top">
       <section class="hero">
         <div class="container hero-grid">
-          <div class="hero-text">
-            <h2 id="headline">Engineer. Problem-solver. Builder of reliable AI.</h2>
-            <p class="lead" id="intro1">It started with curiosity — taking things apart to understand how they work. That curiosity grew into a habit: learn fast, build things that scale, and use AI to solve real problems. I build backend systems and intelligent automation that teams can trust, then iterate until they run reliably in production.</p>
-            <p class="lead small" id="intro2">I'm Rinshi — an AI-forward software engineer (B.Tech, IIT Guwahati) who enjoys turning messy requirements into clean, maintainable systems. Currently building data-driven AI products and backend platforms.</p>
-            <div class="cta-row">
-              <a class="btn" href="#contact">Hire / Contact</a>
-              <a class="btn ghost" href="#projects">See Projects</a>
+          <div class="hero-media">
+            <img src="image.png" alt="Rinshi Kumari" class="profile-photo">
+            <div class="hero-badge">
+              <span>Current Role</span>
+              <strong id="current-role">Software Development Engineer, Mindsprint (May 2025 - Present)</strong>
             </div>
           </div>
-          <div class="hero-card">
-            <div class="contact-block">
-              <h3>Contact</h3>
-              <p>Phone: <span id="phone">+91 9608734558</span></p>
-              <p>Email: <a id="email-link" href="mailto:rinshi2525@gmail.com">rinshi2525@gmail.com</a></p>
-              <p>
-                <a href="#" id="linkedin-link">LinkedIn</a> ·
-                <a href="#" id="github-link" target="_blank" rel="noopener">GitHub</a> ·
-                <a href="#" id="leetcode-link">LeetCode</a>
-              </p>
-              <p style="margin-top:10px"><a class="btn" id="resume-link" href="Rinshi_resume.pdf" download>Download Resume</a></p>
+
+          <div class="hero-text">
+            <p class="eyebrow" id="title">Software Development Engineer</p>
+            <h1 id="headline">Software Development Engineer focused on AI systems, backend platforms, and reliable automation.</h1>
+            <p class="lead" id="intro1"></p>
+            <p class="lead" id="intro2"></p>
+            <div class="hero-actions">
+              <a class="btn" href="#contact">Contact Me</a>
+              <a class="btn secondary" id="resume-link" href="Rinshi_resume.pdf" download>Download Resume</a>
             </div>
-            <div class="summary">
-              <strong>Current</strong>
-              <p id="current-role">Software Development Engineer, Mindsprint (May 2025 – Present)</p>
+            <div class="metrics" aria-label="Career highlights">
+              <div>
+                <strong>90%+</strong>
+                <span>SQL accuracy</span>
+              </div>
+              <div>
+                <strong>85%</strong>
+                <span>faster provisioning</span>
+              </div>
+              <div>
+                <strong>2,000+</strong>
+                <span>DSA problems solved</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="about" class="container about">
-        <h3>About — My Story</h3>
-        <p id="about-p1">What began as curiosity turned into a craft. I love breaking complex problems into clear, testable steps, and building systems that make work easier for people. My interests sit at the intersection of backend engineering and AI — designing reliable pipelines, agentic AI workflows, and production-ready services that scale.</p>
-        <p id="about-p2">I value pragmatic solutions: automated tests, observability, and predictable behaviour. Whether it's a Text-to-SQL assistant, an ML optimization pipeline for manufacturing, or a secure access management backend, I try to ship clean, maintainable, and measurable outcomes.</p>
+      <section id="about" class="section about">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Profile</p>
+            <h2>About</h2>
+          </div>
+          <div class="section-body">
+            <p id="about-p1"></p>
+            <p id="about-p2"></p>
+          </div>
+        </div>
       </section>
 
-      <section id="experience" class="container experience">
-        <h3>Experience</h3>
-        <div id="experience-list"></div>
+      <section id="education" class="section">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Academic Foundation</p>
+            <h2>Education</h2>
+          </div>
+          <div class="section-body">
+            <div id="education-card" class="card"></div>
+          </div>
+        </div>
       </section>
 
-      <section id="projects" class="container projects">
-        <h3>Selected Projects</h3>
-        <div id="projects-list" class="grid"></div>
+      <section id="experience" class="section tinted">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Professional Work</p>
+            <h2>Experience</h2>
+          </div>
+          <div id="experience-list" class="section-body"></div>
+        </div>
       </section>
 
-      <section class="container skills">
-        <h3>Skills</h3>
-        <div id="skills-chips" class="chips"></div>
+      <section id="projects" class="section">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Applied Engineering</p>
+            <h2>Projects</h2>
+          </div>
+          <div id="projects-list" class="section-body project-list"></div>
+        </div>
       </section>
 
-      <section id="contact" class="container contact">
-        <h3>Contact</h3>
-        <p>If you'd like to collaborate or chat about AI, backend systems, or distributed engineering, reach out — I'm always happy to connect.</p>
-        <p>Email: <a href="mailto:rinshi2525@gmail.com">rinshi2525@gmail.com</a></p>
-        <p style="margin-top:8px"><a class="btn" href="Rinshi_resume.pdf" download>Download Resume (PDF)</a></p>
+      <section id="skills" class="section tinted">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Toolbox</p>
+            <h2>Technical Skills</h2>
+          </div>
+          <div id="skills-list" class="section-body skills-grid"></div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Recognition</p>
+            <h2>Achievements</h2>
+          </div>
+          <div id="achievements-list" class="section-body achievement-list"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-panel">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's Build Reliable AI And Backend Systems</h2>
+            <p>I am open to professional opportunities, collaborations, and conversations around AI products, backend platforms, and data-driven engineering.</p>
+          </div>
+          <div class="contact-links">
+            <a id="email-link" href="mailto:rinshi2525@gmail.com">rinshi2525@gmail.com</a>
+            <span id="phone">+91 9608457198</span>
+            <a href="#" id="linkedin-link">LinkedIn</a>
+            <a href="#" id="github-link" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" id="leetcode-link">LeetCode</a>
+            <a class="btn" href="Rinshi_resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container">© 2026 Rinshi Kumari — Built with curiosity.</div>
+      <div class="container">&copy; 2026 Rinshi Kumari. Built with focus, curiosity, and clean engineering.</div>
     </footer>
 
     <script src="script.js"></script>

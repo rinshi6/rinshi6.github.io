@@ -1,46 +1,125 @@
 name: Rinshi Kumari
-headline: Engineer. Problem-solver. Builder of reliable AI.
-title: Software Engineer
-phone: +91 9608734558
+headline: Software Development Engineer focused on AI systems, backend platforms, and reliable automation.
+title: Software Development Engineer
+phone: +91 9608457198
 email: rinshi2525@gmail.com
 linkedin: https://www.linkedin.com/in/rinshi
 github: https://github.com/rinshi6
 leetcode: https://leetcode.com/rinshi
 resume: Rinshi_resume.pdf
 intro1: >
-  It started with curiosity — taking things apart to understand how they work. That curiosity grew into a habit: learn fast, build things that scale, and use AI to solve real problems.
+  I build production-oriented AI and backend systems that translate complex business needs into reliable,
+  measurable software. My work spans Text-to-SQL agents, access management platforms, ML optimization,
+  data pipelines, and developer tooling for agentic AI workflows.
 intro2: >
-  I build backend systems and intelligent automation that teams can trust, then iterate until they run reliably in production. I'm an AI-forward software engineer (B.Tech, IIT Guwahati).
-current_role: Software Development Engineer, Mindsprint (May 2025 – Present)
+  I am a B.Tech graduate from IIT Guwahati with strong foundations in data structures, algorithms,
+  databases, operating systems, and distributed backend development. I enjoy designing systems that are
+  technically rigorous, maintainable, and practical for real teams to use.
+current_role: Software Development Engineer, Mindsprint (May 2025 - Present)
 about:
-  - What began as curiosity turned into a craft. I love breaking complex problems into clear, testable steps, and building systems that make work easier for people.
-  - My interests sit at the intersection of backend engineering and AI — designing reliable pipelines, agentic AI workflows, and production-ready services that scale.
+  - >
+    I am a software engineer with a strong interest in AI-enabled products, backend engineering, and
+    scalable data-driven systems. My engineering approach is grounded in clear problem decomposition,
+    careful validation, and building dependable services that can move from prototype to production.
+  - >
+    At Mindsprint, I have worked across AI assistants, enterprise access workflows, manufacturing
+    optimization, and Model Context Protocol tooling. I focus on clean API design, database efficiency,
+    robust error handling, evaluation loops, observability, and user-focused automation.
+education:
+  institution: Indian Institute of Technology, Guwahati
+  degree: B.Tech in Electronics and Electrical Engineering
+  dates: 2021 - 2025
 experience:
   - company: Mindsprint
     role: Software Development Engineer
-    dates: May 2025 – Present
-    location: On-site Chennai
+    dates: May 2025 - Present
+    location: On-site, Chennai
     bullets:
-      - Built a Text-to-SQL AI Assistant using OpenAI and Snowflake with 90%+ SQL accuracy across 500+ queries using semantic planning, iterative refinement, and confidence scoring.
-      - Implemented User Access Management backend with FastAPI, SQLAlchemy and Microsoft SSO; reduced provisioning time by 85% for 1k+ users with RBAC and multi-level approvals.
-      - Developed ML optimization for rubber manufacturing: data analysis, feature engineering, and linear-programming based optimization resulting in 92% prediction accuracy and 25% improved consistency.
-      - Documented and taught Model Context Protocol (MCP) tools for agent development and led internal workshops for engineers.
+      - >
+        Built a Text-to-SQL AI Assistant using OpenAI and Snowflake, achieving 90%+ SQL accuracy across
+        500+ business queries through semantic query planning, iterative refinement, and confidence scoring.
+      - >
+        Implemented agentic AI workflows with LangGraph, LLM-as-a-Judge evaluation, trajectory analysis,
+        simulation-based testing, and guardrails to improve validation, reduce hallucination, and support
+        reliable query execution.
+      - >
+        Developed a User Access Management backend using FastAPI and SQLAlchemy with Microsoft SSO,
+        centralized access requests, RBAC, and multi-level approvals.
+      - >
+        Replaced fragmented provisioning workflows and reduced access provisioning time by 85% for 1,000+
+        users while improving scalability through async patterns, optimized API/database calls, structured
+        error handling, and production logging.
+      - >
+        Built an ML and optimization system for a rubber manufacturing plant to automate raw material
+        blending, bin allocation, and dryer settings using Python.
+      - >
+        Performed EDA, feature engineering, and large-scale data analysis, achieving 92% prediction accuracy
+        and improving production consistency by 25% through AI-driven optimization and Python-PuLP based
+        linear programming.
+      - >
+        Documented the Model Context Protocol ecosystem for AI agents by developing custom MCP tools that
+        allow agents to retrieve and process knowledge across multiple data sources.
+      - >
+        Conducted an internal technical workshop for 15+ engineers to support MCP adoption and accelerate
+        agent development initiatives.
 projects:
-  - title: Text-to-SQL AI Assistant
-    desc: OpenAI + Snowflake based assistant with semantic query planning, validation, and guardrails. Built agentic workflows using Langgraph and MLflow observability.
-    link: ''
   - title: Ecommerce Chatbot
-    desc: Text-to-SQL agent for 100K+ Olist records: automated query refinement and validation, MLflow tracking, and reliable analytics queries across multiple datasets.
+    meta: Python, LangGraph, LangChain, MLflow, Kaggle, MySQL
+    date: Dec 2025
+    desc: >
+      Built a Text-to-SQL AI agent over 100K+ Olist e-commerce records, translating 20+ business analytics
+      questions into validated SQL queries across 5 interconnected datasets and 10+ report types.
+      Implemented automated SQL validation, query refinement, and MLflow-based observability for tracking
+      prompts, executions, and performance metrics, improving the reliability of customer and order analytics.
     link: ''
 skills:
-  - Python
-  - C++
-  - Java
-  - TypeScript
-  - FastAPI
-  - React
-  - Postgres
-  - Docker
-  - LangChain
-  - LangGraph
-  - MLflow
+  Languages:
+    - Python
+    - C++
+    - Java
+    - JavaScript (ES6+)
+    - TypeScript
+  Backend:
+    - FastAPI
+    - Node.js
+    - Next.js
+    - Express.js
+    - Spring Boot
+  Frontend:
+    - React.js
+    - Next.js
+    - Tailwind CSS
+    - HTML5
+    - CSS3
+  Cloud & Databases:
+    - MySQL
+    - PostgreSQL
+    - MongoDB
+    - PL/SQL
+  DevOps & Tools:
+    - Docker
+    - SSE
+    - Git
+    - CI/CD Pipelines
+    - Jira
+    - Confluence
+    - Linux
+    - Postman
+  AI / ML:
+    - LangGraph
+    - LangChain
+    - NLP
+    - RAG Pipelines
+    - MCP
+    - MLflow
+    - NemoGuardrails
+    - Scikit-Learn
+  Fundamentals:
+    - Operating Systems
+    - DBMS
+    - Computer Networks
+    - Data Structures and Algorithms
+achievements:
+  - Solved 2,000+ DSA problems across competitive programming platforms.
+  - Rated Guardian on LeetCode with a highest rating of 2150.
+  - Achieved multiple under-1000 ranks in LeetCode weekly and biweekly contests.
