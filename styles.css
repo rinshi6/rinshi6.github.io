@@ -1,0 +1,44 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#7c5cff;
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter,system-ui,Segoe UI,Arial;line-height:1.5;background:linear-gradient(180deg,#071023 0%, #07132a 100%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:28px}
+.site-header{backdrop-filter: blur(6px);position:sticky;top:0;background:transparent;padding:10px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{margin:0;font-size:1.25rem;font-weight:700}
+.nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+.nav a:hover{color:var(--accent)}
+.hero{padding:56px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+.hero-text h2{font-size:2rem;margin:0 0 12px}
+.lead{color:#d6e1f2;margin:0 0 12px}
+.lead.small{opacity:.9}
+.cta-row{margin-top:18px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;margin-right:10px}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+.hero-card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+.contact-block h3{margin:0 0 8px}
+.muted{color:var(--muted);font-size:.95rem}
+.about,.experience,.projects,.skills,.contact{padding:36px 0}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.chips span{display:inline-block;background:var(--glass);padding:8px 12px;border-radius:999px;margin:6px 6px 0;color:var(--muted)}
+.site-footer{padding:22px 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .header-inner{flex-direction:row}
+  .nav{display:none}
+}
+
+.fade-up{opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.in{opacity:1;transform:none}

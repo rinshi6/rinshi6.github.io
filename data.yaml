@@ -1,0 +1,46 @@
+name: Rinshi Kumari
+headline: Engineer. Problem-solver. Builder of reliable AI.
+title: Software Engineer
+phone: +91 9608734558
+email: rinshi2525@gmail.com
+linkedin: https://www.linkedin.com/in/rinshi
+github: https://github.com/rinshi6
+leetcode: https://leetcode.com/rinshi
+resume: Rinshi_resume.pdf
+intro1: >
+  It started with curiosity — taking things apart to understand how they work. That curiosity grew into a habit: learn fast, build things that scale, and use AI to solve real problems.
+intro2: >
+  I build backend systems and intelligent automation that teams can trust, then iterate until they run reliably in production. I'm an AI-forward software engineer (B.Tech, IIT Guwahati).
+current_role: Software Development Engineer, Mindsprint (May 2025 – Present)
+about:
+  - What began as curiosity turned into a craft. I love breaking complex problems into clear, testable steps, and building systems that make work easier for people.
+  - My interests sit at the intersection of backend engineering and AI — designing reliable pipelines, agentic AI workflows, and production-ready services that scale.
+experience:
+  - company: Mindsprint
+    role: Software Development Engineer
+    dates: May 2025 – Present
+    location: On-site Chennai
+    bullets:
+      - Built a Text-to-SQL AI Assistant using OpenAI and Snowflake with 90%+ SQL accuracy across 500+ queries using semantic planning, iterative refinement, and confidence scoring.
+      - Implemented User Access Management backend with FastAPI, SQLAlchemy and Microsoft SSO; reduced provisioning time by 85% for 1k+ users with RBAC and multi-level approvals.
+      - Developed ML optimization for rubber manufacturing: data analysis, feature engineering, and linear-programming based optimization resulting in 92% prediction accuracy and 25% improved consistency.
+      - Documented and taught Model Context Protocol (MCP) tools for agent development and led internal workshops for engineers.
+projects:
+  - title: Text-to-SQL AI Assistant
+    desc: OpenAI + Snowflake based assistant with semantic query planning, validation, and guardrails. Built agentic workflows using Langgraph and MLflow observability.
+    link: ''
+  - title: Ecommerce Chatbot
+    desc: Text-to-SQL agent for 100K+ Olist records: automated query refinement and validation, MLflow tracking, and reliable analytics queries across multiple datasets.
+    link: ''
+skills:
+  - Python
+  - C++
+  - Java
+  - TypeScript
+  - FastAPI
+  - React
+  - Postgres
+  - Docker
+  - LangChain
+  - LangGraph
+  - MLflow
