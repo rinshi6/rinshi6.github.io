@@ -4,14 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Rinshi Kumari | Software Development Engineer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="#top" id="name">Rinshi Kumari</a>
+        <a class="logo" href="#top" id="name">Rinshi Kumari<span class="logo-dot">.</span></a>
         <nav class="nav" aria-label="Primary navigation">
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
@@ -19,6 +23,7 @@
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
+        <button class="header-cta" id="signal-toggle" type="button">Signal index <span>&rarr;</span></button>
       </div>
     </header>
 
@@ -29,32 +34,72 @@
             <img src="image.png" alt="Rinshi Kumari" class="profile-photo">
             <div class="hero-badge">
               <span>Current Role</span>
-              <strong id="current-role">Software Development Engineer, Mindsprint (May 2025 - Present)</strong>
+              <strong id="current-role">Software Engineer - AI Solutions, Mindsprint (May 2025 - Present)</strong>
             </div>
           </div>
 
           <div class="hero-text">
-            <p class="eyebrow" id="title">Software Development Engineer</p>
+            <p class="eyebrow"><span class="status-dot"></span><span id="title">Software Development Engineer</span><span class="hero-coordinate">13.0827&deg; N / 80.2707&deg; E</span></p>
             <h2 id="headline">Software Development Engineer focused on AI systems, backend platforms, and reliable automation.</h2>
             <p class="lead" id="intro1"></p>
             <p class="lead" id="intro2"></p>
             <div class="hero-actions">
-              <a class="btn" href="#contact">Contact Me</a>
-              <a class="btn secondary" id="resume-link" href="Rinshi_resume.pdf" download>Download Resume</a>
+              <a class="btn" href="#contact">Start a conversation <span>↗</span></a>
+              <a class="btn secondary" id="resume-link" href="Rinshi_resume.pdf" download>Download resume <span>↓</span></a>
             </div>
             <div class="metrics" aria-label="Career highlights">
               <div>
-                <strong>90%+</strong>
-                <span>SQL accuracy</span>
+                <strong>90%</strong>
+                <span>workflows automated</span>
               </div>
               <div>
-                <strong>85%</strong>
-                <span>faster provisioning</span>
+                <strong>280+</strong>
+                <span>hours saved monthly</span>
               </div>
               <div>
-                <strong>2,000+</strong>
-                <span>DSA problems solved</span>
+                <strong>25%</strong>
+                <span>more manufacturing consistency</span>
               </div>
+            </div>
+            <div class="signal-row" aria-label="Professional focus areas">
+              <span>AI Systems</span><span>Backend Architecture</span><span>Data Products</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="capability-strip" aria-label="Core capabilities">
+        <div class="container capability-inner">
+          <p>Engineering systems that scale from <em>idea</em> to <em>impact.</em></p>
+          <div class="capability-tags"><span>AI AGENTS</span><span>PLATFORM ENGINEERING</span><span>RELIABLE AUTOMATION</span></div>
+        </div>
+      </section>
+
+      <section class="system-map" aria-labelledby="system-map-title">
+        <div class="container system-map__grid">
+          <div class="system-map__intro">
+            <p class="eyebrow">Interactive / system map</p>
+            <h2 id="system-map-title">Trace the work.</h2>
+            <p>Every build starts with a different operational problem. Select a signal to inspect how I approach it.</p>
+            <p class="map-hint">Click a node to change the readout.</p>
+          </div>
+          <div class="map-console">
+            <div class="map-console__top"><span>RINSHI.OS / LIVE</span><span class="live-indicator">● ACTIVE</span></div>
+            <div class="map-stage" role="group" aria-label="Select a system focus">
+              <div class="map-line map-line--one"></div><div class="map-line map-line--two"></div><div class="map-line map-line--three"></div>
+              <div class="map-line map-line--four"></div><div class="map-line map-line--five"></div>
+              <button class="map-node is-active" type="button" data-map="ai"><span>01</span> AI agents</button>
+              <button class="map-node" type="button" data-map="platform"><span>02</span> Platforms</button>
+              <button class="map-node" type="button" data-map="optimization"><span>03</span> Optimization</button>
+              <button class="map-node" type="button" data-map="mlops"><span>04</span> MLOps</button>
+              <button class="map-node" type="button" data-map="realtime"><span>05</span> Real-time</button>
+              <span class="map-core" aria-hidden="true">RK</span>
+            </div>
+            <div class="map-readout" aria-live="polite">
+              <span id="map-readout-type">01 / AI AGENTS</span>
+              <h3 id="map-readout-title">Decision support, with guardrails.</h3>
+              <p id="map-readout-copy">I build agent workflows that combine structured orchestration and LLM-as-a-Judge evaluation, so high-volume operations can become dependable, transparent systems.</p>
+              <strong id="map-readout-stat">90% of email workflows automated</strong>
             </div>
           </div>
         </div>
@@ -90,6 +135,7 @@
           <div class="section-heading">
             <p class="eyebrow">Professional Work</p>
             <h3>Experience</h3>
+            <p class="section-note">Building reliable systems where product complexity meets operational reality.</p>
           </div>
           <div id="experience-list" class="section-body"></div>
         </div>
@@ -100,6 +146,7 @@
           <div class="section-heading">
             <p class="eyebrow">Applied Engineering</p>
             <h3>Projects</h3>
+            <p class="section-note">Selected work across applied AI, data, and developer infrastructure.</p>
           </div>
           <div id="projects-list" class="section-body project-list"></div>
         </div>
@@ -126,28 +173,34 @@
       </section>
 
       <section id="contact" class="section contact">
-        <div class="container contact-panel">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h3>Let's Build Reliable AI And Backend Systems</h3>
-            <p>I am open to professional opportunities, collaborations, and conversations around AI products, backend platforms, and data-driven engineering.</p>
+        <div class="container section-grid contact-panel">
+          <div class="section-heading contact-copy">
+            <p class="eyebrow">Open channel / 24-7</p>
+            <h3>Have a difficult system to untangle?</h3>
           </div>
-          <div class="contact-links">
-            <a id="email-link" href="mailto:rinshi2525@gmail.com">rinshi2525@gmail.com</a>
-            <span id="phone">+91 9608457198</span>
-            <a href="#" id="linkedin-link">LinkedIn</a>
-            <a href="#" id="github-link" target="_blank" rel="noopener">GitHub</a>
-            <a href="#" id="leetcode-link">LeetCode</a>
-            <a class="btn" href="Rinshi_resume.pdf" download>Download Resume</a>
+          <div class="section-body contact-body">
+            <p>I am open to engineering opportunities, AI product conversations, and collaborations where reliable systems make a real difference.</p>
+            <div class="contact-signal"><span></span> Available for the next meaningful build</div>
+            <div class="contact-links" id="contact-links" aria-label="Contact methods"></div>
           </div>
         </div>
       </section>
     </main>
 
+    <aside class="signal-index" id="signal-index" aria-hidden="true">
+      <div class="signal-index__top"><span>INDEX / 2026</span><button id="signal-close" type="button" aria-label="Close signal index">&times;</button></div>
+      <p>Navigate the work by intent.</p>
+      <a href="#experience"><span>01</span> Production systems <b>&nearr;</b></a>
+      <a href="#projects"><span>02</span> Applied intelligence <b>&nearr;</b></a>
+      <a href="#skills"><span>03</span> Technical range <b>&nearr;</b></a>
+      <a href="#contact"><span>04</span> Open a channel <b>&nearr;</b></a>
+    </aside>
+
     <footer class="site-footer">
       <div class="container">&copy; 2026 Rinshi Kumari. Built with focus, curiosity, and clean engineering.</div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
