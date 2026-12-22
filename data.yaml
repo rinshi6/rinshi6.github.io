@@ -1,0 +1,158 @@
+name: Rinshi Kumari
+headline: I build production AI systems that make complex operations simpler, faster, and more reliable.
+title: Software Engineer - AI Solutions
+phone: +91 9608757198
+email: rinshi2525@gmail.com
+linkedin: https://www.linkedin.com/in/rinshi
+github: https://github.com/rinshi6
+leetcode: https://leetcode.com/rinshi
+resume: Rinshi_resume.pdf
+# Add a contact method here; label, value, href, and icon are all you need.
+contacts:
+  - label: Email
+    value: rinshi2525@gmail.com
+    href: mailto:rinshi2525@gmail.com
+    icon: AT
+  - label: Phone
+    value: +91 9608757198
+    href: tel:+919608757198
+    icon: PH
+  - label: LinkedIn
+    value: Connect professionally
+    href: https://www.linkedin.com/in/rinshi
+    icon: IN
+    external: true
+  - label: GitHub
+    value: Browse the code
+    href: https://github.com/rinshi6
+    icon: GH
+    external: true
+  - label: LeetCode
+    value: Problem-solving record
+    href: https://leetcode.com/rinshi
+    icon: LC
+    external: true
+  - label: Codeforces
+    value: Competitive programming profile
+    href: https://codeforces.com/profile/rinshikumari1711
+    icon: CF
+    external: true
+  - label: CodeChef
+    value: Competitive programming profile
+    href: https://www.codechef.com/users/rinshi
+    icon: CC
+    external: true
+  - label: Resume
+    value: Download my resume
+    href: Rinshi_resume.pdf
+    icon: CV
+intro1: >
+  I build production AI solutions across agentic workflows, MLOps, enterprise automation, and backend platforms.
+  My work turns complex, high-volume operations into systems that are measurable, observable, and practical to use.
+intro2: >
+  I work end to end: translating ambiguous workflows into robust APIs and intelligent agents, then strengthening
+  them through evaluation, human-in-the-loop controls, and dependable production engineering.
+current_role: Software Engineer - AI Solutions, Mindsprint (May 2025 - Present)
+about:
+  - >
+    I am a software engineer focused on agentic AI, backend services, and data-driven automation. I enjoy the work
+    between a promising prototype and a trusted production capability: defining the problem clearly, designing for
+    the real workflow, and making every system easier to operate.
+  - >
+    At Mindsprint, I have delivered AI agents, MLOps platforms, Accounts Payable automation, access-management
+    systems, and manufacturing optimization. My engineering practice centers on reliable APIs, asynchronous
+    services, model evaluation, observability, and close collaboration across product and delivery teams.
+education:
+  institution: Indian Institute of Technology, Guwahati
+  degree: B.Tech in Electronics and Electrical Engineering
+  dates: 2021 - 2025
+experience:
+  - company: Mindsprint
+    role: Software Engineer - AI Solutions
+    dates: May 2025 - Present
+    location: On-site, Chennai
+    bullets:
+      - >
+        Led end-to-end development of a LangGraph-based Email AI agent, automating 90% of workflows for a Fortune 500 US client.
+      - >
+        Improved email classification through a multi-stage AI pipeline combining scoring and LLM-as-a-Judge evaluation.
+      - >
+        Architected an enterprise MLOps platform with MLflow, PostgreSQL, and human-in-the-loop routing, reducing manual processing effort by 280+ hours per month.
+      - >
+        Developed an AI-powered Accounts Payable automation solution using GPT-4o, AWS SQS, and OnBase.
+      - >
+        Engineered REST APIs for a User Access Management platform with Microsoft SSO, RBAC, authentication, authorization, and approval workflows, reducing user provisioning time by 85%.
+      - >
+        Designed scalable asynchronous APIs and backend services supporting secure access for 1,000+ users.
+      - >
+        Collaborated with Product, QA, and Frontend teams to unblock dependencies and drive timely pre-release validation.
+      - >
+        Delivered an ML-based optimization system using Random Forest, XGBoost, and linear programming, improving rubber manufacturing consistency by 25%.
+      - >
+        Performed feature engineering, model tuning, and deployment of predictive models used for optimization.
+      - >
+        Built hands-on expertise in Python, agentic AI, microservices, low-level design, Redis, and SQL.
+projects:
+  - title: Ecommerce Insights
+    meta: Python, LangGraph, LangChain, MLflow, SQL
+    date: June 2026
+    desc: >
+      Built a Text-to-SQL AI agent for 100K+ e-commerce records, generating queries across five connected datasets.
+      Implemented SQL validation and refinement with MLflow observability for execution traceability.
+    link: ''
+  - title: Voice RAG Agent
+    meta: LangGraph, FastAPI, PostgreSQL, Streamlit, STT/TTS
+    date: May 2026
+    desc: >
+      Developed a voice-enabled RAG agent combining speech-to-text, text-to-speech, and vector retrieval.
+      Integrated APIs and a Streamlit interface for real-time conversations with persistent PostgreSQL-backed knowledge.
+    link: ''
+  - title: Real-Time Chat App
+    meta: MongoDB, Express, React, Node.js, Socket.IO, Cloudinary
+    date: Sept 2024
+    desc: >
+      Built a real-time MERN chat application with group messaging and sub-100ms message delivery. Designed rich
+      conversation features including voice notes, emojis, and image sharing backed by Cloudinary storage.
+    link: ''
+skills:
+  Languages:
+    - Python
+    - C++
+    - Java
+    - JavaScript
+  Cloud & Databases:
+    - AWS
+    - Azure
+    - Databricks
+    - On-Prem Linux Systems
+    - PostgreSQL
+    - MongoDB
+    - Redis
+  DevOps & Tools:
+    - Docker
+    - Kubernetes
+    - Azure DevOps
+    - Grafana
+    - Prometheus
+    - Git
+    - MLflow
+  AI/ML Frameworks:
+    - LangGraph
+    - LangChain
+    - CrewAI
+    - RAG
+    - MCP
+    - Guardrails
+    - TensorFlow
+  Fundamentals:
+    - OOP
+    - Operating Systems
+    - DBMS
+    - Computer Networks
+    - System Design
+    - DSA
+achievements:
+  - Achieved Guardian on LeetCode with a global rank under 10,000.
+  - Solved 2,000+ DSA problems across competitive programming platforms.
+  - Winner - HitScan JavaScript Game Dev Hackathon, Techniche (team of three), 2022.
+  - Kotak Kanya Scholar, selected in the first cohort for high academic merit, 2021.
